@@ -64,7 +64,7 @@ committed.
 - **Apps entry.** One entry: name, publisher Matumi Software, version, icon, and links for About, Help and Update.
 - **User data stays.** Uninstall removes the program, shortcuts and registry values and leaves the user's data,
   and the Uninstall screen says what stays and how to delete it.
-- **Paths.** Program files, data, registry keys, logs and temp files sit under `Matumi Software\<App>`, and an upgrade
+- **Paths.** Program files, data, registry keys, logs and temp files sit under `Matumi\<App>`, and an upgrade
   from an old path migrates once and keeps the old data. The rule, the paths and the checklist are in Heartwood,
   `docs/file-locations.md`.
 - **Silent installs.** `Setup.exe /quiet`, and the MSI by itself, accept the same documented properties for every
@@ -85,10 +85,10 @@ Each product's `docs/installers.md` ends with the same checklist, ticked on a re
 - a silent install and a silent uninstall
 - a failing install rolls back
 - per-machine products: the same, elevated, in a virtual machine, with the owner clicking any UAC prompt
-- the file location checks: files only under the `Matumi Software\<App>` paths, and the migration cases (see the install test addition in the Heartwood spec, `heartwood/docs/file-locations.md`)
+- the file location checks: files only under the `Matumi\<App>` paths, and the migration cases (see the install test addition in the Heartwood spec, `heartwood/docs/file-locations.md`)
 
 Where an app keeps its program files, data, registry values and logs is set by the Heartwood spec
-`heartwood/docs/file-locations.md`: everything sits under `Matumi Software\<App>`.
+`heartwood/docs/file-locations.md`: everything sits under `Matumi\<App>`.
 
 ## Releasing
 

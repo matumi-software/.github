@@ -69,7 +69,7 @@ shows it, not both. That is decided per product.
 ## What a product tells the window
 
 The install folder, data folder and registry key the `setup.json` names follow the Heartwood spec
-`heartwood/docs/file-locations.md`: everything under `Matumi Software\<App>`.
+`heartwood/docs/file-locations.md`: everything under `Matumi\<App>`.
 
 A product gives the bootstrapper a `setup.json`. The contract is documented in Heartwood
 (`src/installer/bootstrapper/README.md`). It is validated when the product builds, so a bad file fails the build
@@ -151,7 +151,7 @@ Setup shows the Matumi brand as the backdrop and the product in front.
 | Linux | Package metadata, the desktop entry and the icon set. No graphical installer |
 
 Every product follows the same package names, repository layout and build interface, set in
-`docs/release-packages.md`. Where an installed product keeps its files (the `Matumi Software\<App>` folders and the registry
+`docs/release-packages.md`. Where an installed product keeps its files (the `Matumi\<App>` folders and the registry
 key) is set in Heartwood, `docs/file-locations.md`.
 
 ## Where it lives
