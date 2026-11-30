@@ -148,7 +148,8 @@ Setup shows the Matumi brand as the backdrop and the product in front.
 | Linux | Package metadata, the desktop entry and the icon set. No graphical installer |
 
 Every product follows the same package names, repository layout and build interface, set in
-`docs/release-packages.md`.
+`docs/release-packages.md`. Where an installed product keeps its files (the `Matumi\<App>` folders and the registry
+key) is set in Heartwood, `docs/file-locations.md`.
 
 ## Where it lives
 
