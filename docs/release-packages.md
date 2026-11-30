@@ -64,7 +64,7 @@ committed.
 - **Apps entry.** One entry: name, publisher Matumi Software, version, icon, and links for About, Help and Update.
 - **User data stays.** Uninstall removes the program, shortcuts and registry values and leaves the user's data,
   and the Uninstall screen says what stays and how to delete it.
-- **Paths.** Program files, data, registry keys, logs and temp files sit under `Matumi\<App>`, and an upgrade
+- **Paths.** Program files, data, registry keys, logs and temp files sit under `Matumi Software\<App>`, and an upgrade
   from an old path migrates once and keeps the old data. The rule, the paths and the checklist are in Heartwood,
   `docs/file-locations.md`.
 - **Silent installs.** `Setup.exe /quiet`, and the MSI by itself, accept the same documented properties for every
