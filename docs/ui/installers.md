@@ -68,6 +68,9 @@ shows it, not both. That is decided per product.
 
 ## What a product tells the window
 
+The install folder, data folder and registry key the `setup.json` names follow the Heartwood spec
+`heartwood/docs/file-locations.md`: everything under `Matumi Software\<App>`.
+
 A product gives the bootstrapper a `setup.json`. The contract is documented in Heartwood
 (`src/installer/bootstrapper/README.md`). It is validated when the product builds, so a bad file fails the build
 and never a person's install. Unknown fields are errors. These parts matter for the design:

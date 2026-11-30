@@ -85,6 +85,10 @@ Each product's `docs/installers.md` ends with the same checklist, ticked on a re
 - a silent install and a silent uninstall
 - a failing install rolls back
 - per-machine products: the same, elevated, in a virtual machine, with the owner clicking any UAC prompt
+- the file location checks: files only under the `Matumi Software\<App>` paths, and the migration cases (see the install test addition in the Heartwood spec, `heartwood/docs/file-locations.md`)
+
+Where an app keeps its program files, data, registry values and logs is set by the Heartwood spec
+`heartwood/docs/file-locations.md`: everything sits under `Matumi Software\<App>`.
 
 ## Releasing
 
